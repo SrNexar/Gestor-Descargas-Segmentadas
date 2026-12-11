@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi Gestor de Descargas</title><link rel="stylesheet" href="prompt.css">
+</head>
+<body>
+  <header><img src="icons/gestor48.png" alt=""><div><strong>Mi Gestor de Descargas</strong><small>Se detectó una descarga en Edge</small></div></header>
+  <main>
+    <label for="filename">Nombre del archivo</label>
+    <input id="filename" type="text" spellcheck="false" autocomplete="off" placeholder="Preparando descarga…">
+    <div class="meta" id="meta"></div>
+
+    <label>Guardar en</label>
+    <div class="folder-row">
+      <div class="folder" id="folder">Descargas (predeterminada)</div>
+      <button id="browse" type="button">Cambiar…</button>
+    </div>
+
+    <p>¿Cómo deseas descargar este archivo?</p>
+    <label class="remember"><input type="checkbox" id="remember"> Recordar mi elección</label>
+    <div class="actions">
+      <button id="manager" class="primary">Descargar con el gestor</button>
+      <button id="edge">Continuar con Edge</button>
+    </div>
+    <button id="cancel" class="danger" type="button">Cancelar descarga</button>
+    <div id="status" role="status"></div>
+  </main>
+<script src="prompt.js"></script>
+</body></html>

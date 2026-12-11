@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Mi Gestor de Descargas - Integración Edge",
+  "version": "1.1.0",
+  "description": "Envía descargas de Microsoft Edge a Mi Gestor de Descargas.",
+  "permissions": ["downloads", "nativeMessaging", "storage"],
+  "background": {"service_worker": "service_worker.js"},
+  "action": {"default_title": "Mi Gestor de Descargas"},
+  "icons": {"16": "icons/gestor16.png", "48": "icons/gestor48.png", "128": "icons/gestor128.png"}
+}
