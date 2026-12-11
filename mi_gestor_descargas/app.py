@@ -14,6 +14,7 @@ from downloader import DownloadTask, filename_from_url, get_remote_info, sanitiz
 
 # Nombres de relleno que no deben usarse como nombre real del archivo.
 PLACEHOLDER_NAMES = {"", "descarga", "descarga.bin"}
+APP_VERSION = "1.3.1"
 
 
 def format_bytes(value):
@@ -92,7 +93,11 @@ class DownloadApp:
         outer = ttk.Frame(self.root, padding=18)
         outer.pack(fill="both", expand=True)
 
-        ttk.Label(outer, text="Mi Gestor de Descargas", font=("Segoe UI", 18, "bold")).pack(anchor="w")
+        ttk.Label(
+            outer,
+            text=f"Mi Gestor de Descargas v{APP_VERSION}",
+            font=("Segoe UI", 18, "bold"),
+        ).pack(anchor="w")
         ttk.Label(
             outer,
             text="Descargas segmentadas, progreso en tiempo real y reanudación compatible.",
